@@ -2,6 +2,8 @@
 
 Uma landing page moderna e responsiva para Cristiane Gonçalves, Neuropsicóloga baseada em Vitória da Conquista-BA (CRP: 03/4791). Desenvolvida com React, TypeScript, Tailwind CSS, Framer Motion e Locomotive Scroll.
 
+Link: https://www.cristianepsi.com.br/
+
 ## 🎨 Design Features
 
 - **Design Profissional**: Paleta de cores da psicologia (lavenderBlush, bege,paletVioletRed)
